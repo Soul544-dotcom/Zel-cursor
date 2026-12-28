@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zel Cursor</string>
+    <string name="enable_cursor">Enable Zel Cursor</string>
+    <string name="select_apps">Select apps to show the cursor:</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="accessibility_service_description">Shows a D-pad controlled mouse cursor over the apps you select. OK clicks, holding OK for 5 seconds toggles scroll mode.</string>
+</resources>
